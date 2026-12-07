@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Computing Pokhara </title>
+
+    <style>
+        /* =========================
+           BASIC RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f8f5;
+            color: #17201b;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        header {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        nav {
+            height: 75px;
+
+            display: flex;
+            align-items: center;
+
+
+
+
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+    color: #aa6000;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 15px;
+            color: #555;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #aa6600;
+        }
+
+        .nav-button {
+            background: #17201b;
+            color: white;
+
+            padding: 11px 20px;
+            border-radius: 30px;
+
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 650px;
+
+            display: flex;
+            align-items: center;
+
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            width: 55%;
+        }
+
+        .small-title {
+    color: #aa6000;
+            font-size: 13px;
+            font-weight: bold;
+
+            text-transform: uppercase;
+            letter-spacing: 2px;
+
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            line-height: 1.05;
+
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+       color: #aa6000;
+            
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 17px;
+
+            max-width: 600px;
+
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+
+            padding: 14px 23px;
+
+            border-radius: 30px;
+
+            font-weight: bold;
+        }
+
+    .company-name {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #17201b;
+}
+
+.company-name span {
+    color: #aa6000;
+}
+
+
+        .primary-btn {
+            background: #17201b;
+            color: white;
+        }
+
+        .secondary-btn {
+            border: 1px solid #ccc;
+        }
+
+
+        /* =========================
+           HERO CARD
+        ========================= */
+
+        .hero-box {
+            width: 42%;
+            min-height: 400px;
+
+            background: #17201b;
+
+            border-radius: 25px;
+
+            padding: 30px;
+
+            color: white;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .hero-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .hero-box p {
+            color: #b8c0ba;
+            font-size: 14px;
+        }
+
+        .circle {
+            position: absolute;
+
+            width: 250px;
+            height: 250px;
+
+            border-radius: 50%;
+
+    color: #aa6000;
+            background: 
+            #aa6000;
+
+            right: -80px;
+            bottom: -80px;
+        }
+
+        .code-box {
+            background: #252f29;
+
+            padding: 20px;
+
+            border-radius: 12px;
+
+            margin-top: 40px;
+
+            font-family: monospace;
+
+    color: #aa6000;
+            
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        section {
+            padding: 100px 0;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .section-title {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .section-title span {
+          color: #aa6000;
+            
+        }
+
+        .about-text {
+            max-width: 700px;
+           color: #110a01;
+            
+            font-size: 16px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 70px;
+
+            margin-top: 45px;
+        }
+
+        .stat h3 {
+            font-size: 35px;
+        }
+
+        .stat p {
+            color: #777;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services {
+            background: #17201b;
+            color: white;
+        }
+
+        .services .section-title {
+            margin-bottom: 50px;
+        }
+
+        .service-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+        .service-card {
+            border: 1px solid #37423a;
+
+            padding: 30px;
+
+            min-height: 280px;
+
+            border-radius: 18px;
+
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+    
+            background: #aa6000;
+            color: #17201b;
+        }
+
+        .service-number {
+            font-size: 13px;
+            color: #9aaa9f;
+
+            margin-bottom: 70px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 13px;
+            color: #aeb8b0;
+        }
+
+        .service-card:hover p {
+            color: #39420f;
+        }
+
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .projects {
+            background: white;
+        }
+
+        .project-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+        .project {
+            border-radius: 18px;
+
+            overflow: hidden;
+
+            background: #f2f3f0;
+        }
+
+        .project-image {
+            height: 250px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .project-one {
+            background: #dfead0;
+        }
+
+        .project-two {
+            background: #dce7f2;
+        }
+
+        .project-three {
+            background: #eee0d7;
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-info h3 {
+            margin-bottom: 5px;
+        }
+
+        .project-info p {
+            color: #777;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            background: #e9efe3;
+        }
+
+        .contact-box {
+            background: white;
+
+            padding: 60px;
+
+            border-radius: 25px;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 60px;
+        }
+
+        .contact-text p {
+            color: #666;
+            margin-top: 15px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+
+            padding: 14px;
+
+            border: 1px solid #ddd;
+
+            border-radius: 8px;
+
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        form button {
+            border: none;
+
+            padding: 14px;
+
+            border-radius: 30px;
+
+            background: #17201b;
+
+            color: white;
+
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #17201b;
+
+            color: white;
+
+            padding: 30px 0;
+        }
+
+        .footer-content {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+        }
+
+        footer p {
+            color: #9ba69e;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .hero {
+                flex-direction: column;
+
+                gap: 50px;
+            }
+
+            .hero-content,
+            .hero-box {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 48px;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contact-box {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .nav-links,
+            .nav-button {
+                display: none;
+            }
+
+            nav {
+                height: 65px;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero-box {
+                min-height: 320px;
+            }
+
+            section {
+                padding: 70px 0;
+            }
+
+            .section-title {
+                font-size: 35px;
+            }
+
+            .stats {
+                gap: 30px;
+
+                flex-wrap: wrap;
+            }
+
+            .service-grid,
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-box {
+                padding: 30px 20px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+
+                gap: 10px;
+
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header>
+
+        <div class="container">
+
+            <nav>
+
+                <div class="logo">
+                    Computing<span>Pokhara</span>
+                </div>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="#about">About</a>
+                    </li>
+
+                    <li>
+                        <a href="#services">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="#projects">Projects</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+                <a href="#contact" class="nav-button">
+                    Let's Talk
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:60px;">
+
+                <div class="hero-content">
+                    <div class="company-name">
+                        <span>Computing</span> Pokhara
+
+                    </div>
+                    
+                    <div class="small-title">
+                        Digital Solutions
+                    </div>
+
+                    <h1>
+                        We build
+                        <span>digital experiences</span>
+                        that matter.
+                    </h1>
+
+                    <p>
+                        We help businesses transform their ideas into
+                        modern websites, applications and digital products.
+                    </p>
+
+                    <div class="buttons">
+
+                        <a href="#projects" class="btn primary-btn">
+                            View Projects →
+                        </a>
+
+                        <a href="#services" class="btn secondary-btn">
+                            Our Services
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-box">
+
+                    <h3>
+                        Innovation × Technology
+                    </h3>
+
+                    <p>
+                        Building powerful digital products
+                        for modern businesses.
+                    </p>
+
+                    <div class="code-box">
+                        &lt;code&gt;<br><br>
+                        &nbsp;&nbsp;buildFuture();<br>
+                        &nbsp;&nbsp;createImpact();<br>
+                        &nbsp;&nbsp;growTogether();<br><br>
+                        &lt;/code&gt;
+                    </div>
+
+                    <div class="circle"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================== -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <div class="small-title">
+                01 — About Us
+            </div>
+
+            <h2 class="section-title">
+                Technology should make things
+                <span>simpler.</span>
+            </h2>
+
+            <p class="about-text">
+                Computing Pokhara  is a modern IT company focused on
+                creating reliable, beautiful and useful digital products.
+                We combine technology, creativity and business thinking
+                to solve real-world problems.
+            </p>
+
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Projects Completed</p>
+                </div>
+
+                <div class="stat">
+                    <h3>25+</h3>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="stat">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES SECTION
+    ========================== -->
+
+    <section class="services" id="services">
+
+        <div class="container">
+
+            <div class="small-title">
+                02 — Our Services
+            </div>
+
+            <h2 class="section-title">
+                What we
+                <span>do.</span>
+            </h2>
+
+
+            <div class="service-grid">
+
+
+                <div class="service-card">
+
+                    <div class="service-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Web Development
+                    </h3>
+
+                    <p>
+                        Fast, responsive and modern websites
+                        for businesses and organizations.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-number">
+                        02
+                    </div>
+
+                    <h3>
+                        UI / UX Design
+                    </h3>
+
+                    <p>
+                        Simple and attractive user interfaces
+                        designed for better experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-number">
+                        03
+                    </div>
+
+                    <h3>
+                        App Development
+                    </h3>
+
+                    <p>
+                        Scalable mobile and web applications
+                        designed for modern users.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-number">
+                        04
+                    </div>
+
+                    <h3>
+                        Digital Marketing
+                    </h3>
+
+                    <p>
+                        Digital strategies that help businesses
+                        reach and engage their audience.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROJECT SECTION
+    ========================== -->
+
+    <section class="projects" id="projects">
+
+        <div class="container">
+
+            <div class="small-title">
+                03 — Our Work
+            </div>
+
+            <h2 class="section-title">
+                Recent
+                <span>projects.</span>
+            </h2>
+
+
+            <div class="project-grid">
+
+
+                <div class="project">
+
+                    <div class="project-image project-one">
+                        E-Commerce
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Marketly
+                        </h3>
+
+                        <p>
+                            E-commerce Website
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project">
+
+                    <div class="project-image project-two">
+                        Finance App
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Finora
+                        </h3>
+
+                        <p>
+                            Financial Dashboard
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project">
+
+                    <div class="project-image project-three">
+                        Healthcare
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Carely
+                        </h3>
+
+                        <p>
+                            Healthcare Platform
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================== -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="contact-box">
+
+
+                <div class="contact-text">
+
+                    <div class="small-title">
+                        04 — Contact
+                    </div>
+
+                    <h2 class="section-title">
+                        Let's build
+                        <span>something great.</span>
+                    </h2>
+
+                    <p>
+                        Have an idea for a website, application
+                        or digital product? Tell us about it.
+                    </p>
+
+                </div>
+
+
+                <form>
+
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        required
+                    >
+
+                    <textarea
+                        rows="5"
+                        placeholder="Tell us about your project"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Send Message →
+                    </button>
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="logo">
+                  Computer <span>Pokhara</span>
+                  </span>
+                </div>
+
+                <p>
+                    © 2026 Computing Pokhara.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
